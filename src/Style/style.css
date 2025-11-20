@@ -1,0 +1,25 @@
+/* Fonts */
+.elms {font-family: "Elms Sans", sans-serif; }
+.jost {font-family: "Jost", sans-serif; }
+.lora {font-family: "Lora", serif; }
+.syriac {font-family: "Noto Sans Syriac", sans-serif; }
+.playwrite {font-family: "Playwrite CZ", serif; }
+
+/* Text colors */
+.text-primary { color: #682653; }
+.text-light { color: #f1f1f1; }
+.text-soft { color: #fafafa; }
+.text-grayish { color: #878787; }
+.text-accent { color: #a07798; }
+.text-deep { color: #5a1844; }
+
+/* Background colors */
+.bg-primary { background-color: #682653; }
+.bg-light { background-color: #f1f1f1; }
+.bg-soft { background-color: #fafafa; }
+.bg-grayish { background-color: #aeaeb1; }
+.bg-accent { background-color: #a07798; }
+
+.bg-primary:hover{
+    background-color: #5a1844;
+}
